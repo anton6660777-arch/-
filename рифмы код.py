@@ -6,7 +6,7 @@ import aiohttp
 from aiogram import Bot, Dispatcher, F, types
 from aiogram.filters import CommandStart
 
-TOKEN = os.getenv("TOKEN") or os.getenv("BOT_TOKEN")
+TOKEN = os.getenv("TOKEN") or os.getenv("9046678691:AAGOc241WoP0UXHP5NOAcOQxLsjG8M0XXwA")
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
